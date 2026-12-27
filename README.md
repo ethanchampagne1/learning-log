@@ -1,2 +1,2 @@
 # learning-log
-2027 Learning Log
+This repo will track all courses, certifications and projects completed in 2027.
